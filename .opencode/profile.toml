@@ -1,0 +1,7 @@
+[profile]
+name = "base"
+description = "Base orchestrator profile with multi-agent system, common commands, skills, and plugins"
+version = "1.0.0"
+author = "acchapm1"
+tags = ["base", "orchestrator", "multi-agent", "general"]
+extends = ""
